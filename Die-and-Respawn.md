@@ -1,5 +1,3 @@
-#Die and Respawn
-
 Air bubbles count 300 world-ticks (50ms). After that, it counts down health 20 world ticks, and then it kills the player.
 
 For air ticks, the server sends nothing at this time. It is handled by the client.
