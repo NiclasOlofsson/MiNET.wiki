@@ -1,6 +1,35 @@
 # API Documentation
-All information about the API and it's functions.
-We try to keep this page as updated as possible.
+All information about the API and it's functions.<Br>
+We try to keep this page as updated as possible.<br>
+
+### Basic plugin.
+Below an example of the a plugin.<br>
+This would create a plugin with name 'Example Plugin', Description 'An example plugin'. I guess you understand it.<br>
+
+
+<pre><code>
+    [Plugin(PluginName = "Example Plugin", Description = "An example plugin", Author = "MiNET Wiki", PluginVersion = "1.0")]
+    public class MyPlugin : MiNETPlugin
+    {
+        public override void OnEnable()
+        {
+            //Code to execute when plugin gets enabled.
+        }
+        public override void OnDisable()
+        {
+            //Code to execute when plugin gets disabled.
+        }
+    }
+</code></pre>
 
 ### Command Listener
-* Comming soon.
+You can create your own custom commands.<br>
+The following example code will listen for the command '/wiki' and tell the player 'You learned this from the Wiki'<br>
+<pre><code>
+    [Command("wiki", "Wiki.Example")]
+    public void TestCMD(Player source, string[] arguments)
+    {
+        source.SendMessage("You learned this from the Wiki");
+    }
+</code></pre>
+You may be thinking 'What is that Wiki.Example for?' Well, the answer is surprisingly easy. This is the Permission a user needs to execute the command. (More information on the Permission system as soon as this is finished).
