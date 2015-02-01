@@ -27,7 +27,7 @@ You can create your own custom commands.<br>
 The following example code will listen for the command '/wiki' and tell the player 'You learned this from the Wiki'<br>
 <pre><code>
     [Command("wiki", "Wiki.Example")]
-    public void TestCMD(Player source, string[] arguments)
+    public void WikiCommand(Player source, string[] arguments)
     {
         source.SendMessage("You learned this from the Wiki");
     }
