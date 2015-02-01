@@ -1,5 +1,3 @@
-#TNT explosions
-
 Fairly basic. The sequence is something like this:
 
 1. Place a TNT block
