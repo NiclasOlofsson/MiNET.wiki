@@ -11,3 +11,11 @@ The pages below are basically annotation and extra information around the [autom
 [[Entities]]  
 [[Block Entities]]  
 
+## Reference material:
+
+* [Improving your Minecraft server’s performance](http://www.sk89q.com/2013/03/improving-your-minecraft-servers-performance/)
+* [BungeeCord](https://github.com/SpigotMC/BungeeCord)
+* [TickThreading](http://forum.feed-the-beast.com/threads/tickthreading-concurrent-entity-tile-entity-ticks-and-other-optimisations.6498/)
+
+
+
