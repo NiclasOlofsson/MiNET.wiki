@@ -1,8 +1,8 @@
 # MINET的一些简单介绍
 MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 团队成员（目前）：
-* NiclasOlOfsson 
-* knyvven
+* NiclasOlofsson 
+* kennyvv
 
 ***
 
@@ -27,5 +27,5 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 ***
 
 # 鸣谢
-* 亲爱的NiclasOlOfsson大大允许我们在官方的WIKI上建立属于我们自己的一页....
-* 真心感谢knyvven告诉我关于MiNET的一切事物.
+* 亲爱的NiclasOlofsson大大允许我们在官方的WIKI上建立属于我们自己的一页....
+* 真心感谢kennyvv告诉我关于MiNET的一切事物.
