@@ -8,6 +8,7 @@ Fairly basic. The sequence is something like this:
 
 The explosion code is farily straightforward. It calculates a sphere of impact with an explosion factor or 4.0f.
 It then iterates through all the affected blocks (not Air) and
+
 1. Add the coordinates to a list of coordinates affected
 1. Set the block to Air or break block to take care of potential item drops.
 1. Randomly (0-3) sets flamable items on Fire.
