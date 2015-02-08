@@ -4,6 +4,8 @@ We are trying hared to document learnings about the protocol in this wiki. It ma
 
 The pages below are basically annotation and extra information around the [automatically generated MCPE Protocol Specification](../tree/master/src/MiNET/MiNET/Net/MCPE%20Protocol%20Documentation.md)
 
+[[What works, and not]]  
+
 ##Random notes from developing MiNET:   
 [[Die and Respawn]]  
 [[Signs]]  
