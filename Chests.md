@@ -5,6 +5,7 @@ To create a new chest:
 
 Then, on interaction:
 
+1. On UseItem..
 1. Send ContainerOpenPacket.
 1. Send ContainerSetContentPacket.
 1. Send TileEntityPackage.
