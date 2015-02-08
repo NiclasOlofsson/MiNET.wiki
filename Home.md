@@ -7,6 +7,7 @@ The pages below are basically annotation and extra information around the [autom
 ##Random notes from developing MiNET:   
 [[Die and Respawn]]  
 [[Signs]]  
+[[Chests]]  
 [[Tnt]]  
 [[Entities]]  
 [[Block Entities]]  
