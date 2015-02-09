@@ -10,5 +10,12 @@ Then, on interaction:
 1. Send ContainerSetContentPacket.
 1. Send TileEntityPackage.
 
+When content change in the chest:
 
+1. Handle ContainerSetSlot for chest
+1. Handle ContainerSetSlot for player
+
+When done:
+
+1. Handle ContainerClose for chest.
 
