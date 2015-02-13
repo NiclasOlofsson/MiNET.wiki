@@ -8,7 +8,7 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 
 # 信息区
 
-
+Coding地址(方便国人查看项目源码):https://coding.net/u/IDK/p/MiNET/git
 
 ***
 
