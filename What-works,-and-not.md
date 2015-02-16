@@ -1,13 +1,20 @@
+Not-an-all-covering-list. Many things not on the list actually works, and some on the list are not fully implemented.
+
 - [x] Block placements of most blocks. Please report not working blocks (orientation and similar)
 - [x] Entities, Player and PrimedTnT works.
-- [x] Item entities, drops work. No picking up.
-- [x] Items are is to some degree. Bucket, Signs, Doors are implemented. All items that should place blocks, will do so.
-- [x] Inventory and hotbar for player works. Chest inventories in development, expected to work soon.
+- [x] Item entities, drops working.
+- [x] Items are in to some degree. Bucket, Signs, Doors are implemented. All items that should place blocks, will do so. Most special items implemented.
+- [x] Inventory and hotbar for player works.
+- [x] Chest inventories working.
+- [x] Crafting works.
+- [x] Smelting works.
 - [x] Health management is implemented for water and fire. Player to Player damage is hardcoded to 1 regardless of armour and weapons.
+- [ ] Pushback on entities not implemented.
 - [x] Plugins are supported in the code. NO tutorials available, but sample project in the code. A lot of functionality can already be implemented through a plugin at this time, and we keep adding more.
 - [ ] Gravity and movement is not controlled by server.
-- [ ] Pickups not implemented.
-- [ ] Pushback on entities not implemented.
-
-Performance currently at 700 simultaneous players within visiable distance.
+- [x] Flatland generator.
+- [ ] Noise based generator (in development).
+- [ ] Mobs
  
+Performance currently at 700 simultaneous players within visiable distance of eachother. TPS 10-20ms. Latency around 15ms.
+
