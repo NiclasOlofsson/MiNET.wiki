@@ -12,8 +12,6 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 
 2. NiclasOlofsson准备结束地图的问题后开始制作生物的AI，让我们拭目以待。。
 
-Coding地址(方便国人查看项目源码):https://coding.net/u/IDK/p/MiNET/git
-
 ***
 
 # 测试专区
