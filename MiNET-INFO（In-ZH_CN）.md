@@ -26,7 +26,7 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 
 * 1.国内第一家MiNET程序猿住所QQ群：365475738（如果是国际友人比如:NiclasOlOfsson想要进入QQ，请使用国际版QQ）
 
-* 2.[MiNET中文站](https://www.minetcn.com)(正在建设中。。。)
+* 2.[MiNET中文站](http://www.minetcn.com)(正在建设中。。。)
 
 * 3.[我们的GitHub小组](https://github.com/MiNETCN)
 
