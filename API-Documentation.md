@@ -11,7 +11,7 @@ This would create a plugin with name 'Example Plugin', Description 'An example p
     [Plugin("Example Plugin", "An example plugin", "1.0", "MiNET Wiki")]
     public class MyPlugin : MiNETPlugin
     {
-        public override void OnEnable()
+        public override void OnEnable(Level level)
         {
             //Code to execute when plugin gets enabled.
         }
