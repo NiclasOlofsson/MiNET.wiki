@@ -1,0 +1,1 @@
+See [Plugin API page](https://github.com/NiclasOlofsson/MiNET/wiki/Plugin-API-Documentation)
