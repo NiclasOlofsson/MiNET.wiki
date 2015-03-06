@@ -35,6 +35,47 @@ The following example code will listen for the command '/min'.
 	}
 ```
 
+Below, a more complete example of how to trigger an explosion with the radius specified.
+
+``` C#
+	[Command]
+	[Description("Creates an explosion with the specified radius.")]
+	public void Boom(Player player, int radius = 10)
+	{
+		new Explosion(
+			player.Level,
+			new BlockCoordinates((int) player.KnownPosition.X, (int) player.KnownPosition.Y, (int) player.KnownPosition.Z),
+			radius).Explode();
+	}
+``` 
+
+A couple of things to notice about this example. First of all, usage information (in client) is generated automatically based on the name and parameters of the method. Additionally, a description can be specificed using the DescriptionAttribute.
+The **Player** object, if present as the first parameter, is injected automatically. All other method parameters are treated as command parameters. They are automatically converted to the type that is specified for the parameter on interception by MiNET.
+
+The following datatypes can convert automatically
+
+* string
+* short
+* int
+* bool
+* float
+* double
+
+This greatly reduce the code necessary for the plugin author to write in order to get full functionality and parameter parsing out of the command handler method.
+
+The API also support the following notation in order to bypass the type conversion and send the arguments directly (warning: bug in this right now)
+
+``` C#
+	[Command]
+	[Description("Generic command with args.")]
+	public void Generic(Player player, string[] args)
+	{
+		Log.Info("Generic command executed.");
+	}
+``` 
+
+The **args** parameter contain the parameterlist as specified by the user in the chat-windows of the client.
+
 ## Receive packet handler
 
 You can intercept incomming packets by implementing methods that receive the packet as a parameter. Any method implemented according to the rules below, will automatically register as receive packet handlers and do without the PacketHandlerAttribute.
