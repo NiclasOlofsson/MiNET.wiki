@@ -91,3 +91,25 @@ If the **second** parameter is of type **Player** the player for the current req
 	}
 ```
 
+## Full plugin example
+
+The code below is an example that implements a plugin with a send and receive handler for player move packets.
+
+``` C#
+	[Plugin]
+	internal class SimplePlugin : Plugin
+	{
+		[PacketHandler, Receive]
+		public Package HandleIncoming(McpeMovePlayer packet)
+		{
+			return packet; // Process
+		}
+
+		[PacketHandler, Send]
+		public Package HandleOutgoing(McpeMovePlayer packet)
+		{
+			return packet; // Send
+		}
+	}
+```
+
