@@ -1,57 +1,93 @@
-# API Documentation
-All information about the API and it's functions.<Br>
-We try to keep this page as updated as possible.<br>
+MiNET ship with a lot of core Minecraft functionality in place already. But we recognize that sometimes you want more, or just that it would work differently. For this purpose MiNET offer a plugin API for .NET that can be used to create, tweak and twist the functionality to fit your specific needs.
 
-### Basic plugin.
-Below an example of the a plugin.<br>
-This would create a plugin with name 'Example Plugin', Description 'An example plugin'. I guess you understand it.<br>
+**NOTE:** Both the API and the information on this page is experimental and can change without notice. If you have questions about the API please ask them in our gitter chat (link on the main page).
 
+## Functionality supported
 
-<pre><code>
-    [Plugin("Example Plugin", "An example plugin", "1.0", "MiNET Wiki")]
-    public class MyPlugin : MiNETPlugin
-    {
-        public override void OnEnable(Level level)
-        {
-            //Code to execute when plugin gets enabled.
-        }
-        public override void OnDisable()
-        {
-            //Code to execute when plugin gets disabled.
-        }
-    }
-</code></pre>
+The following functionality is currently provided by the API
 
-### Command Listener
-You can create your own custom commands.<br>
-The following example code will listen for the command '/wiki' and tell the player 'You learned this from the Wiki'<br>
-<pre><code>
-    [Command("wiki", "Wiki.Example")]
-    public void WikiCommand(Player source, string[] arguments)
-    {
-        source.SendMessage("You learned this from the Wiki");
-    }
-</code></pre>
-You may be thinking 'What is that Wiki.Example for?' Well, the answer is surprisingly easy. This is the Permission a user needs to execute the command. (More information on the Permission system as soon as this is finished).
+* Plugins can implement receive and send packet handlers
+* Plugins can act as command handlers
 
-### Incomming packet handler
-You can listen for incomming packets, an example:<br>
-<pre><code>
-    [HandlePacket(typeof(McpeMovePlayer))]
-    public void HandlePlayerMovement(Package packet, Player source)
-    {
-         McpeMovePlayer actualPacket = (McpeMovePlayer)packet;
-         //Do stuff with actualPacket
-    }
-</pre></code>
+## Hello world plugin
 
-## Outgoing packet handler
-You can also listen for outgoing packets, an example:<br>
-<pre><code>
-    [HandleSendPacket(typeof(McpeSetHealth))]
-    public void HandleSetHealth(Package packet, Player source)
-    {
-         McpeSetHealth actualPacket = (McpeSetHealth)packet;
-         //Do stuff with actualPacket
-    }
-</pre></code>
+A plugin ultimately must implement the IPlugin interface. However, to make things easier you can base you normal plugins on the Plugin base class and implement only the parts you need.
+
+The following is an example of the least amout of code that is needed to create a new plugin.
+
+``` C#
+	[Plugin]
+	internal class HelloWorld : Plugin
+	{
+	}
+```
+
+## Command handlers
+
+You can create your own custom commands. These commands are send from the clients as text messages that MiNET will parse and hand over to potential command handlers.
+
+The following example code will listen for the command '/min'.
+
+``` C#
+	[Command]
+	public void Min()
+	{
+	}
+```
+
+## Receive packet handler
+
+You can intercept incomming packets by implementing methods that receive the packet as a parameter. Any method implemented according to the rules below, will automatically register as receive packet handlers and do without the PacketHandlerAttribute.
+
+* Method is **public**
+* Method must have return of type **Package**
+* Method **first** parameter is a type derived from **Package**
+* For a send packet handler, the **SendAttribute** is always required.
+
+``` C#
+	public Package MinimalHandler(McpeMovePlayer packet)
+	{
+		return packet; // Handled
+	}
+```
+
+Optionally, you can annotate the method with the PacketHandlerAttribute. This might increase the readability of the code, and can also change it's behaviour. Also notice the ReceiveAttribute below, marking this method as receive handler. Methods are defaulted to recieve handlers.
+
+``` C#
+	[PacketHandler]
+	[Receive]
+	public Package HandleIncomingMove(McpeMovePlayer packet)
+	{
+		return packet;
+	}
+```
+
+In the case you want the plugin to intercept packets that will sent you replace the ReceiveAttribute with the SendAttribute.
+
+``` C#
+	[Send]
+	public Package HandleSendMove(McpeMovePlayer packet)
+	{
+		return packet;
+	}
+```
+
+If a handler method return null it will stop further processing of the packet. This works both for send and receive handlers the same.
+
+``` C#
+	[Send]
+	public Package HandleSendMove(McpeMovePlayer packet)
+	{
+		return null; // Halt processing
+	}
+```
+
+If the **second** parameter is of type **Player** the player for the current request will be injected.
+
+``` C#
+	public Package HandleSendMove(McpeMovePlayer packet, Player player)
+	{
+		return packet;
+	}
+```
+
