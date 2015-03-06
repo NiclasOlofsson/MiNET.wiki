@@ -17,7 +17,7 @@ The following is an example of the least amout of code that is needed to create 
 
 ``` C#
 	[Plugin]
-	internal class HelloWorld : Plugin
+	public class HelloWorld : Plugin
 	{
 	}
 ```
@@ -138,7 +138,7 @@ The code below is an example that implements a plugin with a send and receive ha
 
 ``` C#
 	[Plugin]
-	internal class SimplePlugin : Plugin
+	public class SimplePlugin : Plugin
 	{
 		[PacketHandler, Receive]
 		public Package HandleIncoming(McpeMovePlayer packet)
