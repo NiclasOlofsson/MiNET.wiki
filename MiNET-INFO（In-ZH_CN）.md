@@ -8,9 +8,7 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 
 # 信息区
 
-1. kennyvv已上传关于制图的代码，经过NiclasOlofsson的精简和筛选，下一次的commit可能会是一次很好的更新。。
-
-2. NiclasOlofsson准备结束地图的问题后开始制作生物的AI，让我们拭目以待。。
+1.大更新，插件系统全面更新，写起来更方便快捷。
 
 ***
 
@@ -18,7 +16,7 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 
 * IP:www.minetcn.com
 * port: 19132
-* MiNET中国论坛已成立，论坛正建设中，很快会面世。。。。
+* 论坛地址:minetcn.com
 
 ***
 
@@ -26,11 +24,17 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 
 * 1.国内第一家MiNET程序猿住所QQ群：365475738（如果是国际友人比如:NiclasOlOfsson想要进入QQ，请使用国际版QQ）
 
-* 2.[MiNET中文站](http://www.minetcn.com)(正在建设中。。。)
+* 2.[MiNET中文站](http://minetcn.com)已面世欢迎各位注册使用
 
 * 3.[我们的GitHub小组](https://github.com/MiNETCN)
 
 ***
+
+#加入我们
+##条件
+* 1.拥有C#开发基础
+* 2.代码书写能力较强，逻辑能力够强，代码规范性强
+* 3.拥有一个github账号，并star了很多C#的开发项目，或者之前曾开发过PocketMine插件的也行
 
 # 鸣谢
 * 亲爱的NiclasOlofsson大大允许我们在官方的WIKI上建立属于我们自己的一页....
