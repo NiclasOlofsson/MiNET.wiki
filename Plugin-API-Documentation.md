@@ -6,6 +6,7 @@ MiNET ship with a lot of core Minecraft functionality in place already. But we r
 
 The following functionality is currently provided by the API
 
+* Bootstrapping of server through startup classes.
 * Plugins can implement receive and send packet handlers
 * Plugins can act as command handlers
 
@@ -153,4 +154,34 @@ The code below is an example that implements a plugin with a send and receive ha
 		}
 	}
 ```
+
+## Bootstrapping of server
+
+A lot of the core functionality of MiNET can be replaced by implementing various provider interfaces. However, in order to replace this functionality, it needs to be reconfigured before the server spring into action. So to cover these scenarios and avoid tedious configuration of the startup, a plugin developer can choose to implement IStartup and bootstrap the server.
+
+Below a full example of how the identity management in the server can be completely replaced via simple code configuration. 
+
+``` C#
+	[Plugin]
+	public class StartupPlugin : Plugin, IStartup
+	{
+		private static readonly ILog Log = LogManager.GetLogger(typeof (StartupPlugin));
+
+		/// <summary>
+		/// Startup class for MiNET. Example sets the user and role managers and stores 
+		/// for the application.
+		/// </summary>
+		/// <param name="server"></param>
+		public void Configure(MiNetServer server)
+		{
+			server.UserManager = new UserManager<User>(new DefaultUserStore());
+			server.RoleManager = new RoleManager<Role>(new DefaultRoleStore());
+			Log.Info("Executed startup successfully. Replaced identity managment.");
+		}
+	}
+``` 
+
+If you want to know more about identity management in MiNET, please see the official ASP.NET identity documentation:
+* [MSDN - Microsoft.AspNet.Identity](https://msdn.microsoft.com/en-us/library/microsoft.aspnet.identity(v=vs.108).aspx)
+* [Overview of Custom Storage Providers for ASP.NET Identity](http://www.asp.net/identity/overview/extensibility/overview-of-custom-storage-providers-for-aspnet-identity)
 
