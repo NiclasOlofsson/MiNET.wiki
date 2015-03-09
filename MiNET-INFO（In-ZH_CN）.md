@@ -5,6 +5,14 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 * kennyvv
 
 ***
+#安装信息
+
+### WINDOWS情况下:
+
+登录[MiNET中文站](http://minetcn.com)找到资源专区的[MiNETServer](http://minetcn.com/resources/minetserver-for-cmd.1/)下载后点击MiNETServer.exe运行服务器。。。
+
+
+***
 
 # 信息区
 
