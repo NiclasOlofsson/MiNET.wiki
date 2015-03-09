@@ -185,3 +185,7 @@ If you want to know more about identity management in MiNET, please see the offi
 * [MSDN - Microsoft.AspNet.Identity](https://msdn.microsoft.com/en-us/library/microsoft.aspnet.identity(v=vs.108).aspx)
 * [Overview of Custom Storage Providers for ASP.NET Identity](http://www.asp.net/identity/overview/extensibility/overview-of-custom-storage-providers-for-aspnet-identity)
 
+## More examples
+
+* [Configuration in JSON and XML](https://gist.github.com/NiclasOlofsson/b2538ac412d3c7310d04)
+
