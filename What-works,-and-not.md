@@ -2,19 +2,21 @@ Not-an-all-covering-list. Many things not on the list actually works, and some o
 
 ## Features
 - [x] Multi-world handling through plugin API.
-- [x] Block placements of most blocks. Please report not working blocks (orientation and similar)
+- [x] Block placements of most blocks. Please report not working blocks (orientation and similar).
+- [x] Water and lava physics.
 - [x] Entities, Players and PrimedTnT are working.
 - [x] Item entities & drops.
 - [x] Items are in to some degree. Bucket, Signs, Doors are implemented. All items that should place blocks, will do so. Most special items implemented.
 - [x] Inventory and hotbar for player.
 - [x] Chest inventories.
+- [x] Armour.
 - [x] Crafting.
 - [x] Smelting.
 - [x] Health management is implemented for water and fire. Player to Player damage is working, however armor is ignored and damage values for most some items are not implemented yet.
 - [x] Plugin development (full support)
 - [ ] Mobs
 - [ ] Pushback on entities.
-- [ ] Gravity and movement controlled by server.
+- [ ] Gravity and movement controlled by server (arrows, snowballs, etc).
 - [x] Flatland generator.
 - [ ] Noise based generator (Works, but still in development).
 - [ ] Biomes for Noise based Generator.
