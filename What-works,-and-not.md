@@ -1,5 +1,7 @@
 Not-an-all-covering-list. Many things not on the list actually works, and some on the list are not fully implemented.
 
+## Features
+- [x] Multi-world handling through plugin API.
 - [x] Block placements of most blocks. Please report not working blocks (orientation and similar)
 - [x] Entities, Players and PrimedTnT are working.
 - [x] Item entities & drops.
@@ -9,7 +11,7 @@ Not-an-all-covering-list. Many things not on the list actually works, and some o
 - [x] Crafting.
 - [x] Smelting.
 - [x] Health management is implemented for water and fire. Player to Player damage is working, however armor is ignored and damage values for most some items are not implemented yet.
-- [x] Plugins (supported in the code. NO tutorials available, but sample project in the code. A lot of functionality can already be implemented through a plugin at this time, and we keep adding more.)
+- [x] Plugin development (full support)
 - [ ] Mobs
 - [ ] Pushback on entities.
 - [ ] Gravity and movement controlled by server.
@@ -17,5 +19,7 @@ Not-an-all-covering-list. Many things not on the list actually works, and some o
 - [ ] Noise based generator (Works, but still in development).
 - [ ] Biomes for Noise based Generator.
  
-Performance currently at 700 simultaneous players within visiable distance of eachother. TPS 10-20ms. Latency around 15ms. Aprox it means 10.000.000 player moves per second handled by the server at 4-600Mbit/s outgoing.
+## Performance
+Currently at 700 simultaneous players within visiable distance of eachother. TPS 10-20ms. Latency around 15ms. Aprox it means 10.000.000 player moves per second handled by the server at 4-600Mbit/s outgoing.
 
+Also tested for 1000 players distributed over 100 worlds and works. At 2000 players network beings to buffer so needs improvements.
