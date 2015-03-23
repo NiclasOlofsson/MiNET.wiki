@@ -188,4 +188,4 @@ If you want to know more about identity management in MiNET, please see the offi
 ## More examples
 
 * [Configuration in JSON and XML](https://gist.github.com/NiclasOlofsson/b2538ac412d3c7310d04)
-
+* [Command Sign](https://gist.github.com/NiclasOlofsson/c273a8f0f38f54723ea3)
