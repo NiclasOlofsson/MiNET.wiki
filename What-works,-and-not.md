@@ -24,4 +24,5 @@ Not-an-all-covering-list. Many things not on the list actually works, and some o
 ## Performance
 Currently at 700 simultaneous players within visiable distance of eachother. TPS 10-20ms. Latency around 15ms. Aprox it means 10.000.000 player moves per second handled by the server at 4-600Mbit/s outgoing.
 
-Also tested for 1000 players distributed over 100 worlds and works. At 2000 players network begin to buffer heavily, so still needs improvements.
+Tested for 5000 player distrubuted over 60 worlds/levels. That is currently the max for the CPU. But this is only at aprox 6mbit/s input, and I've tested it at 25mbit/s input, so will look into how to speed the outgoing up a bit.
+
