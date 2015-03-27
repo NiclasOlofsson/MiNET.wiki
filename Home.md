@@ -13,6 +13,7 @@ The pages below are basically annotation and extra information around the [autom
 [[Tnt]]  
 [[Entities]]  
 [[Block Entities]]  
+[[Bow & Arrows]]  
 
 ## Reference material:
 
