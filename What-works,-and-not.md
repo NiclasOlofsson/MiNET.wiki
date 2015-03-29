@@ -14,8 +14,8 @@ Not-an-all-covering-list. Many things not on the list actually works, and some o
 - [x] Smelting.
 - [x] Health management is implemented, but not using armour and damage calculations correctly.
 - [x] Plugin development (full support)
-- [x] Spawn mobs
-- [ ] Mobs with AI
+- [x] Spawn mobs using Plugin API.
+- [ ] Mobs with AI.
 - [ ] Pushback on entities.
 - [x] Gravity and movement controlled by server (arrows, snowballs, etc).
 - [x] Flatland generator.
