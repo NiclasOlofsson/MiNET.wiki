@@ -1,6 +1,8 @@
+These are examples of what can be implemented with the server, and probably many of them will be implemented as plugins.
+
 These descriptions is coming from http://mineplex.com/faq
 
-These are examples of what can be implemented with the server, and probably many of them will be implemented as plugins.
+More mini-games at http://www.minecraftguides.org/mini-games/ including downloadable maps.
 
 ##Classics
 
@@ -96,4 +98,3 @@ This game has two teams that must try to reach maximum points by killing members
 ### Team Deathmatch
 
 Like Dominate, you are able to use one of the five classes to kill players on the enemy team. The main objective is to kill players. Whichever team reaches maximum points by the end of the game wins.
-
