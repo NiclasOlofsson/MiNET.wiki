@@ -4,14 +4,6 @@ These are examples of what can be implemented with the server, and probably many
 
 ##Classics
 
-### Draw My Thing
-
-This classic game can have up to 5 players at once. Each person gets two turns at drawing the word that they are given, on a large drawing canvas (made of wool). You can select a colour by right-clicking the colour pad, which is located above the drawing canvas. 
-
-While you are drawing, players can type in chat to try guess the word. The first person to guess the word gets three points, while others get one. 
-
-There is a total of 10 rounds, and the person with the most points at the end wins.
-
 ### Castle Siege
 
 There are two teams in this game, Defenders and Undead. The Defenders team spawn in a castle with King Sparklez (a zombie who is idle, at his throne), and must protect him from the Undead, who spawn outside the castle. 
@@ -34,7 +26,7 @@ There are currently 18 mobs of choice. SSM maps have small, separate floating is
 
 ### Mine-Strike
 
-This mini-game is based off the game called Counter-Strike. There are two teams; SWAT and Al Jaha. A Resource Texturepack is needed to display guns, accessories and armours. 
+This mini-game is based off the game called Counter-Strike. There are two teams; SWAT and Al Jaha.
 
 To win the game, your team must win 8 rounds. If Al Jaha manages to explode a bomb at site A or B, they will win the round, but if SWAT manages to defuse the bomb then they win the round. 
 
@@ -42,14 +34,8 @@ You can also win a round by eliminating all members of the enemy team.
 
 ##Arcade
 
-### Wither Assault
-In this game there are two teams; humans and withers. The humans must do their best to hide from the Withers, so that their lives do not run out. The Withers fly around and use abilities to kill all humans.
-
 ### Micro Battle
 This arcade games revolves around four teams fighting each other and trying to be the last team alive. Each team spawns on a small section of the map (separated with lava) and has a small house (filled with blocks) that can be used for cover. As time goes by, the map begins to slowly compress from the outsides. If only members of one team is left alive, they win.
-
-### Snake
-The main objective of this arcade game is to be last alive. You spawn on a sheep, and as time goes by more sheep will begin to spawn in a line (as a snake) behind you. As you move, the snake will follow your direction. If you run into another persons snake, you die.
 
 ### Death Tag
 At the beginning of Death Tag, one player is selected to be the Alpha Chaser. This player must run around to kill members of the Runner team and infect them. Killing them will turn them into a Chaser. These Chasers must help the Alpha Chaser to kill members of the Runner Team. Last alive wins.
@@ -65,14 +51,6 @@ The main objective of this game is to kill all surrounding players and to shoot 
 ### Sheep Quest
 
 In this game, there are four teams that fight to carry sheep back to their base. Throughout the game, sheep will spawn in the middle of the map and players can use their saddle to pick them up. While carrying a sheep, if another player hits you then the sheep will fall to the ground. You are able to steal sheep from the bases of other team. At the end of the game, the team with the most sheep wins.
-
-### Dragons
-
-In this arcade game you have to stop yourself from being thrown into surrounding water by dragons. All players in this game spawn in a small area and must run around, escaping the dragon attacks. These dragons will fly down from the sky to hit you backwards into water. When you fall into water, you will begin to lose health. Last alive wins.
-
-### Dragon Escape
-
-Dragon Escape is a parkour-based game where you must make your way through a parkour while trying to run from Douglas The Dragon. Douglas makes his way through the parkour and will kill anyone in his path. You can win the game by completing the parkour, or getting further than everyone else.
 
 ### Turf Wars
 
