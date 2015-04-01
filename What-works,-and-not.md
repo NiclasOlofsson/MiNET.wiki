@@ -27,3 +27,4 @@ Currently at 700 simultaneous players within visiable distance of eachother. TPS
 
 Tested for 5000 player distrubuted over 60 worlds/levels. That is currently the max for the CPU. But this is only at aprox 6mbit/s input, and I've tested it at 25mbit/s input, so will look into how to speed the outgoing up a bit.
 
+Anvil chunkloading is now faster than ever. Thanks to some seriously performance enhancements to (fnbt)[https://github.com/fragmer/fNbt], pre-caching chunks for the spawn now takes 1.5s where it used to take 20-30s earlier. This will have a huge impact on chunk performance and CPU when running the server with large and complex worlds.
