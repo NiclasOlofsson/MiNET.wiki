@@ -9,26 +9,50 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 
 ### WINDOWS情况下:
 
-登录[MiNET中文站](http://minetcn.com)找到资源专区的[MiNETServer](http://minetcn.com/resources/minetserver-for-cmd.1/)下载后点击MiNETServer.exe运行服务器。。。
+* 1.登录[编译网站](https://ci.appveyor.com/project/NiclasOlofsson/MiNET/branch/master).
 
+* 2.右上角你会发现有个"Artifacts"的选项，点击它.
+
+* 3.在显示框中你会看到以"src\MiNET\MiNET.Service\bin\minet-server.zip"开头的这行，点击它进入下载
+
+* 4.解压下载好的压缩文件,将它解压到一个文件夹中.
+
+* 5.在解压的文件夹里创建一个叫做"server.conf"的文件（服务器配置文件，详细内容请下翻..）
+
+* 6.在解压出来的文件中找到"MiNET.Service.exe"，双击运行(最好是用管理员身份运行)
+
+* 7.当你看到以下内容,说明你已经开服成功了...
+``` C#
+      Configuration Result:
+      [Success] Name MiNET
+      [Success] DisplayName MiNET Service
+      [Success] Description MiNET MineCraft Pocket Edition server.
+      [Success] ServiceName MiNET
+      Topshelf v3.2.150.0, .NET Framework v4.0.30319.42000
+      INFO [NetService] - Starting MiNET
+      INFO [iNetServer] - Initializing...
+      INFO [iNetServer] - Loading plugins...
+      INFO [iNetServer] - Plugins loaded!
+      INFO [rlds.Level] - World pre-cache 241 chunks completed in 1100ms
+      INFO [iNetServer] - Server open for business on port 19132 ...
+      The MiNET service is now running, press Control+C to exit.
+```
 
 ***
 
 # 信息区
 
-* 1.大更新，插件系统全面更新，写起来更方便快捷。
+* 1.插件系统仿bukkit模式
 
-* 2.MiNET中文站已全面上线，欢迎各位国内外友人注册参与。
-
-* 3.如果你想了解关于MiNET插件的相关信息可以进入[MiNET中文站](http://minetcn.com)参与各种讨论，稍后我会更新一些关于MiNET的插件API文档。
+* 2.如果你想了解关于MiNET插件的相关信息可以进入[gitter](https://gitter.im/NiclasOlofsson/MiNET)参与各种讨论.
 
 ***
 
 # 测试专区
 
-* IP:www.minetcn.com
+* IP:test.inpvp.net
 * port: 19132
-* 论坛地址:minetcn.com
+* 论坛地址:minetcn.com(暂时停用)
 
 ***
 
@@ -36,9 +60,7 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 
 * 1.国内第一家MiNET程序猿住所QQ群：365475738（如果是国际友人比如:NiclasOlOfsson想要进入QQ，请使用国际版QQ）
 
-* 2.[MiNET中文站](http://minetcn.com)已面世欢迎各位注册使用
-
-* 3.[我们的GitHub小组](https://github.com/MiNETCN)
+* 2.[我们的GitHub小组](https://github.com/MiNETCN)
 
 ***
 
