@@ -44,7 +44,7 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 
 * 1.插件系统仿bukkit模式
 
-* 2.[MiNETCN](www.minetcn.com)重新开启,有什么想法的少年请到讨论区发帖.....
+* 2.[MiNETCN](http://www.minetcn.com/forum.php)重新开启,有什么想法的少年请到讨论区发帖.....
 
 * 3.如果你想了解关于MiNET插件的相关信息可以进入[gitter](https://gitter.im/NiclasOlofsson/MiNET)参与各种讨论.
 
