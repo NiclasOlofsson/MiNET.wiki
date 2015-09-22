@@ -52,7 +52,7 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 
 # 测试专区
 
-* IP:test.inpvp.net
+* IP:play.bladestorm.net
 * port: 19132
 * 论坛地址:minetcn.com(暂时停用)
 
