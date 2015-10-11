@@ -37,6 +37,53 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
       INFO [iNetServer] - Server open for business on port 19132 ...
       The MiNET service is now running, press Control+C to exit.
 ```
+***
+
+# 关于server.conf
+
+``` 
+    //加载超时
+    InacvitityTimeout=8500
+    //ip(不填会自动获取)
+    ip=0.0.0.0
+    //端口
+    port=19132
+    //是否转发所有玩家
+    ForwardAllPlayers=false
+    //转发IP
+    ForwardIP=127.0.0.1
+    //转发端口
+    ForwardPort=19132
+    //是否启用安全保护
+    EnableSecurity=false 
+    //最大玩家数量
+    MaxNumberOfPlayers=1000  
+    //是否允许查询
+    EnableQuery=false
+    //motd
+    motd=MiNET: MCPE Server
+    //是否启用插件
+    PluginDisabled=false
+    //插件文件夹，可直接写路径，不用打双引号
+    PluginDirectory=Plugins
+    //PC地图文件夹，填写方式同插件文件夹
+    PCWorldFolder=World
+    //水偏移
+    PCWaterOffset=0
+    //图种
+    seed=noise
+    //游戏模式
+    GameMode=0
+    //难度 
+    Difficulty=0
+    //视距
+    ViewDistance=250
+    //地图提供者
+    WorldProvider=flat
+    //是否启动统计信息（debug信息刷屏系列）
+    EnableStatistics=true
+
+```
 
 ***
 
