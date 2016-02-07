@@ -8,12 +8,15 @@ The first step is to clone the repository. The repo uses submodules so it's easi
 
 Once you've cloned the repository, you can use the `xbuild` tool to compile the code. You'll need a relatively recent version of Mono to be able to run the server (3.10.x) and you might find that your distribution's repositories (if you're relying on them) have a version that's too old. As a result, you may want to looking into downloading the latest stable Mono build from the [website](http://www.mono-project.com/download/#download-lin). xbuild will want to be given the path to the solution file to work:
 
-    cd MiNET; xbuild src/MiNET/MiNET.sln
+    xbuild src/MiNET/MiNET.sln
 
-If the build fails, try manually setting the TargetFrameworkVersion:
+If the build fails, because of many errors like `The predefined type `System.Exception' is not defined or imported` try manually setting the TargetFrameworkVersion:
 
-    cd MiNET; xbuild /p:TargetFrameworkVersion="v4.5" src/MiNET/MiNET.sln
+    xbuild /p:TargetFrameworkVersion="v4.5" src/MiNET/MiNET.sln
 
+If the build fails because of `The type or namespace name 'Topshelf' could not be found. Are you missing an assembly reference?` you have to manually restore the package(s) with nuget:
+
+    nuget restore src/MiNET/MiNET.sln
 
 #### Troubleshooting
 
