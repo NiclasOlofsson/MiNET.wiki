@@ -2,7 +2,7 @@
 MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 团队成员（目前）：
 * NiclasOlofsson 
-* kennyvv
+* kennyvv（AFK...）
 
 ***
 #安装信息
@@ -78,7 +78,7 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
     Difficulty=0
     //视距
     ViewDistance=250
-    //地图提供者
+    //地图格式
     WorldProvider=flat
     //是否启动统计信息（debug信息刷屏系列）
     EnableStatistics=true
@@ -89,27 +89,27 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 
 # 信息区
 
-* 1.插件系统仿bukkit模式
+* 1.[MiNETForum](http://www.minetforum.com/forum/index.php)
+ 
+* 2.如果你想了解关于MiNET插件的相关信息可以进入[gitter](https://gitter.im/NiclasOlofsson/MiNET)参与各种讨论.
 
-* 2.[MiNETCN](http://www.minetcn.com/forum.php)重新开启,有什么想法的少年请到讨论区发帖.....
-
-* 3.如果你想了解关于MiNET插件的相关信息可以进入[gitter](https://gitter.im/NiclasOlofsson/MiNET)参与各种讨论.
+* 3.更新饥饿系统....
 
 ***
 
 # 测试专区
 
-* IP:play.bladestorm.net
+* IP:beta.minepocket.com
 * port: 19132
-* 论坛地址:minetcn.com(暂时停用)
+* 主页地址:http://www.minetforum.com/
 
 ***
 
 # 联系我们的方式：
 
-* 1.国内第一家MiNET程序猿住所QQ群：365475738（如果是国际友人比如:NiclasOlOfsson想要进入QQ，请使用国际版QQ）
+* 1.MiNET中文官方群：365475738
 
-* 2.[我们的GitHub小组](https://github.com/MiNETCN)
+* 2.[我们的GitHub小组](https://github.com/MiNETPlugins)
 
 ***
 
