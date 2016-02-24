@@ -10,9 +10,9 @@ Once you've cloned the repository, you can use the `xbuild` tool to compile the 
 
     xbuild src/MiNET/MiNET.sln
 
-If the build fails, because of many errors like `The predefined type `System.Exception' is not defined or imported` try manually setting the TargetFrameworkVersion:
+If the build fails, because of many errors like `The predefined type 'System.Exception' is not defined or imported` try manually setting the TargetFrameworkVersion:
 
-    xbuild /p:TargetFrameworkVersion="v4.6" src/MiNET/MiNET.sln
+    xbuild /p:TargetFrameworkVersion="v4.5" src/MiNET/MiNET.sln
 
 If the build fails because of `The type or namespace name 'Topshelf' could not be found. Are you missing an assembly reference?` you have to manually restore the package(s) with nuget:
 
