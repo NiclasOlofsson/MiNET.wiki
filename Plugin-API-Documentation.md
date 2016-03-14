@@ -181,6 +181,11 @@ Below a full example of how the identity management in the server can be complet
 	}
 ``` 
 
+If you want to know more about identity management in MiNET, please see the official ASP.NET identity documentation:
+* [MSDN - Microsoft.AspNet.Identity](https://msdn.microsoft.com/en-us/library/microsoft.aspnet.identity(v=vs.108).aspx)
+* [Overview of Custom Storage Providers for ASP.NET Identity](http://www.asp.net/identity/overview/extensibility/overview-of-custom-storage-providers-for-aspnet-identity)
+
+
 ## Events
 
 MiNET also offers a couple of Events to make a few things a bit easier.
@@ -202,11 +207,6 @@ MiNET also offers a couple of Events to make a few things a bit easier.
 		player.PlayerLeave += (o, eventArgs) => eventArgs.Player.Level.BroadcastMessage($"{ChatColors.Gold}[{ChatColors.Red}-{ChatColors.Gold}]{ChatFormatting.Reset} {eventArgs.Player.Username}");
 	};
 ``` 
-
-
-If you want to know more about identity management in MiNET, please see the official ASP.NET identity documentation:
-* [MSDN - Microsoft.AspNet.Identity](https://msdn.microsoft.com/en-us/library/microsoft.aspnet.identity(v=vs.108).aspx)
-* [Overview of Custom Storage Providers for ASP.NET Identity](http://www.asp.net/identity/overview/extensibility/overview-of-custom-storage-providers-for-aspnet-identity)
 
 ## More examples
 
