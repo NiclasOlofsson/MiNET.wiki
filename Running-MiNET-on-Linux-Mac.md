@@ -1,4 +1,4 @@
-On Linux, compiling and using the server is relatively straightforward but there are a few things that can catch you out in the process.
+On Linux/Mac, compiling and using the server is relatively straightforward but there are a few things that can catch you out in the process.
 
 ### Compiling the server
 
