@@ -8,7 +8,7 @@ The first step is to clone the repository. The repo uses submodules so it's easi
 git clone --recursive https://github.com/NiclasOlofsson/MiNET.git
 ```
 
-Once you've cloned the repository, you can use the xbuild tool to compile the code. You'll need a relatively recent version of Mono to be able to run the server (3.10.x) and you might find that your distribution's repositories (if you're relying on them) have a version that's too old. As a result, you may want to looking into downloading the latest stable Mono build from the website. xbuild will want to be given the path to the solution file to work:
+Once you've cloned the repository, you can use the xbuild tool to compile the code. You'll need a relatively recent version of Mono to be able to run the server (3.10.x) and you might find that your distribution's repositories (if you're relying on them) have a version that's too old. As a result, you may want to looking into downloading the latest stable Mono build from the [website](http://www.mono-project.com/download/#download-lin). xbuild will want to be given the path to the solution file to work:
 
 ```
 xbuild src/MiNET/MiNET.sln
@@ -33,7 +33,7 @@ You might have some issues with the tool downloading NuGet packages. You'll see 
 ```
 WARNING: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure
 ```
-To fix this, follow the instructions in this StackOverflow answer.
+To fix this, follow the instructions in [this StackOverflow answer.](http://stackoverflow.com/a/16589218)
 
 ## Running the server
 
