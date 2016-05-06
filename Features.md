@@ -1,4 +1,4 @@
-Not-an-all-covering-list. Many things not on the list actually works, and some on the list are not fully implemented.
+This list does not contain everything within MiNET, as many things that are not on the list are actually implemented, and some of the features on the list are not fully working.
 
 ## Features
 - [x] Multi-world handling through plugin API.
