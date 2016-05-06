@@ -18,14 +18,6 @@ If the build fails because of `The type or namespace name 'Topshelf' could not b
 
     nuget restore src/MiNET/MiNET.sln
 
-#### Troubleshooting
-
-You might have some issues with the tool downloading NuGet packages. You'll see an error like the one below if this is the case:
-
-    WARNING: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure
-
-To fix this, follow the instructions in [this StackOverflow answer](http://stackoverflow.com/a/16589218).
-
 ### Running the server
 
 Now that the code is compiled, you can run the MiNET.Service.exe file using Mono:
@@ -44,7 +36,15 @@ If everything went as expected, you should see the following output:
 MiNET runing. Press <enter> to stop service..
 ```
 
-#### Troubleshooting
+### Troubleshooting
+
+You might have some issues with the tool downloading NuGet packages. You'll see an error like the one below if this is the case:
+
+    WARNING: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure
+
+To fix this, follow the instructions in [this StackOverflow answer](http://stackoverflow.com/a/16589218).
+
+***
 
 If you instead see an exception like the one in the stack trace below, you need to update your version of Mono.
 
@@ -55,4 +55,12 @@ at MiNET.Utils.ZLibStream..ctor (System.IO.Stream stream, CompressionLevel level
 at (wrapper remoting-invoke-with-check) MiNET.Utils.ZLibStream:.ctor (System.IO.Stream,System.IO.Compression.CompressionLevel,bool)
 at MiNET.Worlds.ChunkColumn.GetBytes () [0x00000] in <filename unknown>:0
 at MiNET.Worlds.Level.<Initialize>m__0 (System.Object state) [0x00000] in <filename unknown>:0 
+```
+
+***
+
+If you get an exception that some path/file was not found and the displayed paths contain backslashes, you have to manually edit the file `src/MiNET/MiNET.Service/server.conf` and fix the paths.
+```
+ERROR [iNetServer] - Error during startup!
+System.IO.DirectoryNotFoundException: Could not find a part of the path "/mnt/hdd/MiNET/src/MiNET/MiNET.Service/bin/Debug/D:\Development\Worlds\TopixMedia Lobby/level.dat".
 ```
