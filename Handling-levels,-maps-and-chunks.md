@@ -33,4 +33,4 @@ A major issue, and something to take in to consideration is how MCPE renders chu
 
 ![](https://i.imgur.com/zOw4Jd3.png)
 
-This diagram is also known in the MiNET community as a "Boobogram"
+This diagram is also known in the MiNET community as a "Boobogram".
