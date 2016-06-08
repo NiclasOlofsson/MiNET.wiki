@@ -93,15 +93,11 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
  
 * 2.如果你想了解关于MiNET插件的相关信息可以进入[gitter](https://gitter.im/NiclasOlofsson/MiNET)参与各种讨论.
 
-* 3.更新饥饿系统....
-
 ***
 
-# 测试专区
+# 主页地址
 
-* IP:beta.minepocket.com
-* port: 19132
-* 主页地址:http://www.minetforum.com/
+* http://www.minetforum.com/
 
 ***
 
