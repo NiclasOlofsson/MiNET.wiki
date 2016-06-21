@@ -4,7 +4,7 @@ Fairly basic. The sequence is something like this:
 1. Use Flint and Steel on the TNT block
 1. Create a PrimedTNT entity, spawn it with a fuse of 80 world-ticks.
 1. On entity tick, countdown the fuse to 0 (it's a byte).
-1. When 0, despawn the Primed TNT, and do the exlopsion.
+1. When 0, despawn the Primed TNT, and do the explosion.
 
 The explosion code is farily straightforward. It calculates a sphere of impact with an explosion factor or 4.0f.
 It then iterates through all the affected blocks (not Air) and
