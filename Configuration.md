@@ -19,7 +19,7 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
     <tr>
       <td>port</td>
       <td>A numeric value</td>
-      <td>19134</td>
+      <td>19132</td>
       <td>The server port</td>
     </tr>
     <tr>
@@ -49,7 +49,7 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
     <tr>
       <td>MaxNumberOfPlayers</td>
       <td>A numeric value</td>
-      <td>1</td>
+      <td>1000</td>
       <td>The maximum number of players allowed on the server</td>
     </tr>
     <tr>
@@ -61,7 +61,7 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
     <tr>
       <td>InactivityTimeout</td>
       <td>A numeric value</td>
-      <td>2000</td>
+      <td>8500</td>
       <td>Inactivity timeout in seconds</td>
     </tr>
     <tr>
@@ -79,7 +79,7 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
     <tr>
       <td>motd</td>
       <td>A text value</td>
-      <td></td>
+      <td>MiNET: MCPE Server</td>
       <td>Message of the day (MOTD)</td>
     </tr>
     <tr>
@@ -133,13 +133,13 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
     <tr>
       <td>PCWorldFolder</td>
       <td>A text value</td>
-      <td></td>
+      <td>World</td>
       <td>The location of an Anvil (World Provider) world</td>
     </tr>
     <tr>
       <td>PCWaterOffset</td>
       <td>A numeric value</td>
-      <td>30</td>
+      <td>0</td>
       <td>PC water offset calculated in blocks</td>
     </tr>
     <tr>
@@ -169,7 +169,7 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
           <li>false</li>
         </ul>
       </td>
-      <td>true</td>
+      <td>false</td>
       <td>Do not load plugins</td>
     </tr>
     <tr>
