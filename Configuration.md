@@ -107,7 +107,7 @@
           <li>Creative</li>
         </ul>
       </td>
-      <td>flat</td>
+      <td>Survival</td>
       <td>Game mode</td>
     </tr>
     <tr>
@@ -120,7 +120,7 @@
           <li>Normal</li>
         </ul>
       </td>
-      <td>flat</td>
+      <td>Normal</td>
       <td>The game difficulty</td>
     </tr>
     <tr>
@@ -186,7 +186,7 @@
           <li>false</li>
         </ul>
       </td>
-      <td>flase</td>
+      <td>false</td>
       <td>Core commands enabled</td>
     </tr>
     <tr>
@@ -198,7 +198,7 @@
           <li>false</li>
         </ul>
       </td>
-      <td>flase</td>
+      <td>false</td>
       <td>Pets enabled</td>
     </tr>
   </tbody>
