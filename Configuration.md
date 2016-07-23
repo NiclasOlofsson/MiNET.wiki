@@ -30,19 +30,19 @@
         </ul>
       </td>
       <td>true</td>
-      <td>Forward all players</td>
+      <td>Forward all players **DEPRECATED**</td>
     </tr>
     <tr>
       <td>ForwardIP</td>
       <td>An IP address</td>
       <td></td>
-      <td>Forward IP address</td>
+      <td>Forward IP address **DEPRECATED**</td>
     </tr>
     <tr>
       <td>ForwardPort</td>
       <td>A numeric value</td>
       <td></td>
-      <td>Forward port</td>
+      <td>Forward port **DEPRECATED**</td>
     </tr>
     <tr>
       <td>MaxNumberOfPlayers</td>
@@ -145,7 +145,7 @@
         </ul>
       </td>
       <td>true</td>
-      <td>Enable vanilla MiNET security</td>
+      <td>Enable vanilla MiNET security **TO BE DEPRECATED**</td>
     </tr>
     <tr>
       <td>PluginDirectory</td>
@@ -175,7 +175,7 @@
         </ul>
       </td>
       <td>false</td>
-      <td>Nice lobby enabled</td>
+      <td>Nice lobby enabled **NON-VANILLA**</td>
     </tr>
     <tr>
       <td>CoreCommands.Enabled</td>
@@ -187,7 +187,7 @@
         </ul>
       </td>
       <td>false</td>
-      <td>Core commands enabled</td>
+      <td>Core commands enabled **NON-VANILLA**</td>
     </tr>
     <tr>
       <td>Pets.Enabled</td>
@@ -199,7 +199,7 @@
         </ul>
       </td>
       <td>false</td>
-      <td>Pets enabled</td>
+      <td>Pets enabled **NON-VANILLA**</td>
     </tr>
   </tbody>
 </table>
