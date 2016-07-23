@@ -88,7 +88,9 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
         List
         <ul>
           <li>anvil</li>
-          <li>flat</li>
+          <li>flat or flatland</li>
+          <li>cool</li>
+          <li>experimental</li>
         </ul>
       </td>
       <td>flat</td>
@@ -97,7 +99,7 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
     <tr>
       <td>ViewDistance</td>
       <td>A numeric value</td>
-      <td>22</td>
+      <td>11</td>
       <td>View distance calculated in blocks</td>
     </tr>
     <tr>
@@ -125,7 +127,7 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
           <li>Peaceful</li>
         </ul>
       </td>
-      <td>Normal</td>
+      <td>Peaceful</td>
       <td>The game difficulty</td>
     </tr>
     <tr>
