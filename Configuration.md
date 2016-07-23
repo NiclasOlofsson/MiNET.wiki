@@ -127,7 +127,7 @@
       <td>PCWorldFolder</td>
       <td>A text value</td>
       <td></td>
-      <td>A valid folder on the PC for the World</td>
+      <td>The location of an Anvil (World Provider) world</td>
     </tr>
     <tr>
       <td>PCWaterOffset</td>
@@ -145,13 +145,13 @@
         </ul>
       </td>
       <td>true</td>
-      <td>Enable security</td>
+      <td>Enable vanilla MiNET security</td>
     </tr>
     <tr>
       <td>PluginDirectory</td>
       <td>A text value</td>
       <td></td>
-      <td>A valid directory on the PC for the plugins</td>
+      <td>The directory from which plugins are loaded</td>
     </tr>
     <tr>
       <td>PluginDisabled</td>
@@ -163,7 +163,7 @@
         </ul>
       </td>
       <td>true</td>
-      <td>Plugin disabled</td>
+      <td>Do not load plugins</td>
     </tr>
     <tr>
       <td>NiceLobby.Enabled</td>
