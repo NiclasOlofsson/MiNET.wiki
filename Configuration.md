@@ -65,6 +65,42 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
       <td>Inactivity timeout in seconds</td>
     </tr>
     <tr>
+      <td>UseEncryption</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>false</td>
+      <td>Use encryption</td>
+    </tr>
+    <tr>
+      <td>UseEncryptionForAll</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>flase</td>
+      <td>Use encryption for all</td>
+    </tr>
+    <tr>
+      <td>ForceOrderingForAll</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>false</td>
+      <td>Force ordering for all</td>
+    </tr>
+    <tr>
       <td>EnableStatistics</td>
       <td>
         A Boolean value
@@ -101,6 +137,18 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
       <td>A numeric value</td>
       <td>11</td>
       <td>View distance calculated in blocks</td>
+    </tr>
+    <tr>
+      <td>MaxViewDistance</td>
+      <td>A numeric value</td>
+      <td>22</td>
+      <td>Maximum view distance calculated in blocks</td>
+    </tr>
+    <tr>
+      <td>MoveRenderDistance</td>
+      <td>A numeric value</td>
+      <td>1</td>
+      <td>Move render distance calculated in blocks</td>
     </tr>
     <tr>
       <td>GameMode</td>
