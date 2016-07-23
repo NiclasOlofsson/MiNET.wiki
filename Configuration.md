@@ -1,5 +1,7 @@
-**Note**: This information is _incomplete_ and _inaccurate_. It should be completed by people who actually understand all of these configuration.
+**Note**: This information is _incomplete_ and _inaccurate_. It should be completed by people who actually understand all of these configurations.
 
+# server.conf
+The _server.conf_ file is used by MiNET to configure how the server will behave.
 <table>
   <tbody>
     <tr>
@@ -105,6 +107,8 @@
         <ul>
           <li>Survival</li>
           <li>Creative</li>
+          <li>Adventure</li>
+          <li>Spectator</li>
         </ul>
       </td>
       <td>Survival</td>
@@ -116,8 +120,9 @@
         List
         <ul>
           <li>Easy</li>
-          <li>Peaceful</li>
           <li>Normal</li>
+          <li>Hard</li>
+          <li>Peaceful</li>
         </ul>
       </td>
       <td>Normal</td>
