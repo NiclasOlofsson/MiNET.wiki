@@ -1,0 +1,205 @@
+**Note**: This information is _incomplete_ and _inaccurate_. It should be completed by people who actually understand all of these configuration.
+
+<table>
+  <tbody>
+    <tr>
+      <th>Configuration</th>
+      <th>Value</th>
+      <th>Default</th>
+      <th>Description</th>
+    </tr>
+    <tr>
+      <td>ip</td>
+      <td>An IP address</td>
+      <td>0.0.0.0</td>
+      <td>The server IP address</td>
+    </tr>
+    <tr>
+      <td>port</td>
+      <td>A numeric value</td>
+      <td>19134</td>
+      <td>The server port</td>
+    </tr>
+    <tr>
+      <td>ForwardAllPlayers</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>true</td>
+      <td>Forward all players</td>
+    </tr>
+    <tr>
+      <td>ForwardIP</td>
+      <td>An IP address</td>
+      <td></td>
+      <td>Forward IP address</td>
+    </tr>
+    <tr>
+      <td>ForwardPort</td>
+      <td>A numeric value</td>
+      <td></td>
+      <td>Forward port</td>
+    </tr>
+    <tr>
+      <td>MaxNumberOfPlayers</td>
+      <td>A numeric value</td>
+      <td>1</td>
+      <td>The maximum number of players allowed on the server</td>
+    </tr>
+    <tr>
+      <td>MaxNumberOfConcurrentConnects</td>
+      <td>A numeric value</td>
+      <td>1</td>
+      <td>The maximum number of concurrent connects</td>
+    </tr>
+    <tr>
+      <td>InactivityTimeout</td>
+      <td>A numeric value</td>
+      <td>2000</td>
+      <td>Inactivity timeout in seconds</td>
+    </tr>
+    <tr>
+      <td>EnableStatistics</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>true</td>
+      <td>Enable statistics</td>
+    </tr>
+    <tr>
+      <td>motd</td>
+      <td>A text value</td>
+      <td></td>
+      <td>Message of the day (MOTD)</td>
+    </tr>
+    <tr>
+      <td>WorldProvider</td>
+      <td>
+        List
+        <ul>
+          <li>anvil</li>
+          <li>flat</li>
+        </ul>
+      </td>
+      <td>flat</td>
+      <td>World provider</td>
+    </tr>
+    <tr>
+      <td>ViewDistance</td>
+      <td>A numeric value</td>
+      <td>22</td>
+      <td>View distance calculated in blocks</td>
+    </tr>
+    <tr>
+      <td>GameMode</td>
+      <td>
+        List
+        <ul>
+          <li>Survival</li>
+          <li>Creative</li>
+        </ul>
+      </td>
+      <td>flat</td>
+      <td>Game mode</td>
+    </tr>
+    <tr>
+      <td>Difficulty</td>
+      <td>
+        List
+        <ul>
+          <li>Easy</li>
+          <li>Peaceful</li>
+          <li>Normal</li>
+        </ul>
+      </td>
+      <td>flat</td>
+      <td>The game difficulty</td>
+    </tr>
+    <tr>
+      <td>PCWorldFolder</td>
+      <td>A text value</td>
+      <td></td>
+      <td>A valid folder on the PC for the World</td>
+    </tr>
+    <tr>
+      <td>PCWaterOffset</td>
+      <td>A numeric value</td>
+      <td>30</td>
+      <td>PC water offset calculated in blocks</td>
+    </tr>
+    <tr>
+      <td>EnableSecurity</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>true</td>
+      <td>Enable security</td>
+    </tr>
+    <tr>
+      <td>PluginDirectory</td>
+      <td>A text value</td>
+      <td></td>
+      <td>A valid directory on the PC for the plugins</td>
+    </tr>
+    <tr>
+      <td>PluginDisabled</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>true</td>
+      <td>Plugin disabled</td>
+    </tr>
+    <tr>
+      <td>NiceLobby.Enabled</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>false</td>
+      <td>Nice lobby enabled</td>
+    </tr>
+    <tr>
+      <td>CoreCommands.Enabled</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>flase</td>
+      <td>Core commands enabled</td>
+    </tr>
+    <tr>
+      <td>Pets.Enabled</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>flase</td>
+      <td>Pets enabled</td>
+    </tr>
+  </tbody>
+</table>
