@@ -221,7 +221,7 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
       <td>Do not load plugins</td>
     </tr>
     <tr>
-      <td>NiceLobby.Enabled</td>
+      <td><PluginName>.Enabled</td>
       <td>
         A Boolean value
         <ul>
@@ -229,32 +229,8 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
           <li>false</li>
         </ul>
       </td>
-      <td>false</td>
-      <td>Nice lobby enabled **NON-VANILLA**</td>
-    </tr>
-    <tr>
-      <td>CoreCommands.Enabled</td>
-      <td>
-        A Boolean value
-        <ul>
-          <li>true</li>
-          <li>false</li>
-        </ul>
-      </td>
-      <td>false</td>
-      <td>Core commands enabled **NON-VANILLA**</td>
-    </tr>
-    <tr>
-      <td>Pets.Enabled</td>
-      <td>
-        A Boolean value
-        <ul>
-          <li>true</li>
-          <li>false</li>
-        </ul>
-      </td>
-      <td>false</td>
-      <td>Pets enabled **NON-VANILLA**</td>
+      <td>true</td>
+      <td>Enables/Disables Plugins</td>
     </tr>
   </tbody>
 </table>
