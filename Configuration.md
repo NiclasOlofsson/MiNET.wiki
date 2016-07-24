@@ -185,7 +185,7 @@ Blank lines are also ignored.
       <td>PCWorldFolder</td>
       <td>A text value</td>
       <td>World</td>
-      <td>The location of an Anvil (World Provider) world. The path can relative or absolute.</td>
+      <td>The location of an Anvil (World Provider) world. The path can be relative or absolute.</td>
     </tr>
     <tr>
       <td>PCWaterOffset</td>
