@@ -221,7 +221,7 @@ The _server.conf_ file is used by MiNET to configure how the server will behave.
       <td>Do not load plugins</td>
     </tr>
     <tr>
-      <td>\<PluginName\>.Enabled</td>
+      <td>PluginName.Enabled</td>
       <td>
         A Boolean value
         <ul>
