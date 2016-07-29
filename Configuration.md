@@ -104,6 +104,18 @@ Blank lines are also ignored.
       <td>Force ordering for all.</td>
     </tr>
     <tr>
+      <td>MinWorkerThreads</td>
+      <td>A numeric value</td>
+      <td>-1</td>
+      <td>The Min number of Worker Threads.</td>
+    </tr>
+    <tr>
+      <td>MinCompletionPortThreads</td>
+      <td>A numeric value</td>
+      <td>-1</td>
+      <td>The Min number of Completion Port Threads.</td>
+    </tr>
+    <tr>
       <td>EnableStatistics</td>
       <td>
         A Boolean value
