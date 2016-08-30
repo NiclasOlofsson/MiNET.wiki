@@ -1,16 +1,20 @@
-* - Install VMware Fusion in MAC
-* - Install Windows 10 in VMware Fusion
-* - Install VS2015 in Windows 10
-* - Install VS CODE in MAC
-* - Share the Download Folder by VMware Setting
-* - Set the Download Filder to Y: by Windows 10
-* - Set the network to bridge mode by VMware Setting
-* - Download MiNET source code into the Download Folder
-* - Edit the TESTPLUGIN source code in VS CODE, Build & Test Plugins in Windows 10 - VS2015.
+* Install VMware Fusion in MAC
+* Install Windows 10 in VMware Fusion
+* Install VS2015 in Windows 10
+* Install VS CODE in MAC
+* Share the Download Folder by VMware Setting
+* Set the Download Filder to Y: by Windows 10
+* Set the network to bridge mode by VMware Setting
+* Download MiNET source code into the Download Folder
+* Download a PC mine game map to ./world
+* Edit ./server.conf
+* Edit the TESTPLUGIN source code in VS CODE, Build & Test Plugins in Windows 10 - VS2015.
 
-[More question free to chat me @zxl777](https://gitter.im/NiclasOlofsson/MiNET)
+[More question free to chat me @zxl777](https://gitter.im/NiclasOlofsson/MiNET)  
 
-**server.conf**
+
+<br><br><br>
+**This file must be set correctly - server.conf**
 ```
 #DO NOT REMOVE THIS LINE - MiNET Config
 ip=0.0.0.0
