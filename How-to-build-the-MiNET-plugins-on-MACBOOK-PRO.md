@@ -1,3 +1,4 @@
+**I am building MiNET plugins on Macbook - VMware - Windows 10 - VS2015**
 * Install VMware Fusion in MAC
 * Install Windows 10 in VMware Fusion
 * Install VS2015 in Windows 10
