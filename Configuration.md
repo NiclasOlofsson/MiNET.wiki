@@ -134,6 +134,12 @@ Blank lines are also ignored.
       <td>Message of the day (MOTD).</td>
     </tr>
     <tr>
+      <td>motd-2nd</td>
+      <td>A text value</td>
+      <td>MiNET</td>
+      <td>Second message of the day (MOTD). Displayed below the message of the day (MOTD).</td>
+    </tr>
+    <tr>
       <td>WorldProvider</td>
       <td>
         List
@@ -216,6 +222,18 @@ Blank lines are also ignored.
       </td>
       <td>true</td>
       <td>Enable vanilla MiNET security. **TO BE DEPRECATED**</td>
+    </tr>
+    <tr>
+      <td>EnableCommands</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>false</td>
+      <td>Wether commands should be enabled or not.</td>
     </tr>
     <tr>
       <td>PluginDirectory</td>
