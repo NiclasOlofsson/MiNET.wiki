@@ -301,17 +301,5 @@ Blank lines are also ignored.
       <td>false</td>
       <td>Enables / disables block ticking (leafe decay etc)</td>
     </tr>
-    <tr>
-      <td>EnableCommands</td>
-      <td>
-        A Boolean value
-        <ul>
-          <li>true</li>
-          <li>false</li>
-        </ul>
-      </td>
-      <td>false</td>
-      <td>Enables / disables commands.</td>
-    </tr>
   </tbody>
 </table>
