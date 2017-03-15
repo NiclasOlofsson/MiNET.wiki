@@ -151,7 +151,7 @@ Blank lines are also ignored.
         </ul>
       </td>
       <td>flat</td>
-      <td>World provider.</td>
+      <td>The world provider to be used</td>
     </tr>
     <tr>
       <td>ViewDistance</td>
@@ -183,7 +183,7 @@ Blank lines are also ignored.
         </ul>
       </td>
       <td>Survival</td>
-      <td>Game mode.</td>
+      <td>The default gamemode for players</td>
     </tr>
     <tr>
       <td>Difficulty</td>
@@ -264,6 +264,54 @@ Blank lines are also ignored.
       </td>
       <td>true</td>
       <td>Enables / disables a plugin.</td>
+    </tr>
+    <tr>
+      <td>CalculateLights</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>false</td>
+      <td>If true, MiNET does light calculations for anvil worlds.</td>
+    </tr>
+    <tr>
+      <td>CheckForSafeSpawn</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>false</td>
+      <td>If true, MiNET makes sure that players don't spawn inside of blocks.</td>
+    </tr>
+    <tr>
+      <td>EnableBlockTicking</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>false</td>
+      <td>Enables / disables block ticking (leafe decay etc)</td>
+    </tr>
+    <tr>
+      <td>EnableCommands</td>
+      <td>
+        A Boolean value
+        <ul>
+          <li>true</li>
+          <li>false</li>
+        </ul>
+      </td>
+      <td>false</td>
+      <td>Enables / disables commands.</td>
     </tr>
   </tbody>
 </table>
