@@ -77,7 +77,7 @@ Blank lines are also ignored.
         </ul>
       </td>
       <td>false</td>
-      <td>Use encryption.</td>
+      <td>Enable / Disable encryption</td>
     </tr>
     <tr>
       <td>UseEncryptionForAll</td>
@@ -89,7 +89,7 @@ Blank lines are also ignored.
         </ul>
       </td>
       <td>flase</td>
-      <td>Use encryption for all.</td>
+      <td>If true, forces encryption for all players. If false, only enables encryption for XBOX Live users</td>
     </tr>
     <tr>
       <td>ForceOrderingForAll</td>
@@ -239,7 +239,7 @@ Blank lines are also ignored.
       <td>PluginDirectory</td>
       <td>A text value</td>
       <td></td>
-      <td>The directory from which plugins are loaded.</td>
+      <td>The directory from which plugins are loaded, can have multiple folders by using semicolons to split them.</td>
     </tr>
     <tr>
       <td>PluginDisabled</td>
@@ -251,7 +251,7 @@ Blank lines are also ignored.
         </ul>
       </td>
       <td>false</td>
-      <td>Do not load plugins.</td>
+      <td>If set to true, plugins are disabled</td>
     </tr>
     <tr>
       <td><i>PluginName</i>.Enabled</td>
