@@ -88,7 +88,7 @@ Blank lines are also ignored.
           <li>false</li>
         </ul>
       </td>
-      <td>flase</td>
+      <td>false</td>
       <td>If true, forces encryption for all players. If false, only enables encryption for XBOX Live users</td>
     </tr>
     <tr>
