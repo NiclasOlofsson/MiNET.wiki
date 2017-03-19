@@ -32,5 +32,7 @@ Hostile mobs can be seen as essential to UHC and in many regards not. As you yet
 
 Fall damage would be good to have.
 
+Maps have mob-spawners. Implement them (block entities) so players can harvest them. Make sure loot chests generate loot too.
+
 # TODO:
 - BUG: Regenerate issues because the client in part does it client-side.
