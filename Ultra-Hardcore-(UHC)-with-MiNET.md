@@ -9,6 +9,8 @@ Nothing special about hunger, other than it doesn't provide regeneration of heal
 # Block handling (break, place)
 Missing: Nothing
 
+Could be nice using block ticking for grass spread (shelter UHC players). And for crop growth. But not strictly required. Also tree-growing might . be a thing.
+
 # Crafting
 Missing: Nothing
 
@@ -27,6 +29,8 @@ Missing: Spider is an essential provider of string. At this time, MiNET does not
 
 # Hostile mobs
 Hostile mobs can be seen as essential to UHC and in many regards not. As you yet undecided if the AI required for fight will be implemented.
+
+Fall damage would be good to have.
 
 # TODO:
 - BUG: Regenerate issues because the client in part does it client-side.
