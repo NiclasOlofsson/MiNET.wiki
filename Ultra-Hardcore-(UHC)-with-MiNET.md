@@ -1,7 +1,7 @@
-Notes on the Minecraft vanilla features required for UHC.
+Notes on the Minecraft vanilla features required for UHC. Using MiNET for UHC will require a new game mode specifically implemented by the server since hardcore mode is not provided by the client. This page is about the work necessary to implement this new "hardcore" game mode.
 
 # Health
-UHC require new game mode specifically implemented by the server. Natural regeneration is disabled and only way of regen is from eating golden apples.
+Natural regeneration is disabled and only way of regen is from eating golden apples.
 
 # Hunger
 Nothing special about hunger, other than it doesn't provide regeneration of health.
@@ -29,4 +29,4 @@ Missing: Spider is an essential provider of string. At this time, MiNET does not
 Hostile mobs can be seen as essential to UHC and in many regards not. As you yet undecided if the AI required for fight will be implemented.
 
 # TODO:
-- todo list
+- BUG: Regenerate issues because the client in part does it client-side.
