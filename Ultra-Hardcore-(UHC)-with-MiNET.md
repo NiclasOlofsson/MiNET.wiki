@@ -7,7 +7,7 @@ Natural regeneration is disabled and only way of regen is from eating golden app
 Nothing special about hunger, other than it doesn't provide regeneration of health.
 
 # Block handling (break, place)
-Missing: Nothing
+Crop blocks doesn't drop properly.
 
 Could be nice using block ticking for grass spread (shelter UHC players). And for crop growth. But not strictly required. Also tree-growing might . be a thing.
 
