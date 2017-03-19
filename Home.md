@@ -14,6 +14,7 @@ The pages below provide extra information upon [automatically generated Minecraf
 [[Entities]]  
 [[Block Entities]]  
 [[Bow & Arrows]]  
+[[Ultra Hardcore (UHC) with MiNET]]  
 
 ## Reference material:
 
