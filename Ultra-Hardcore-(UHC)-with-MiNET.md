@@ -7,22 +7,25 @@ Natural regeneration is disabled and only way of regen is from eating golden app
 Nothing special about hunger, other than it doesn't provide regeneration of health.
 
 # Block handling (break, place)
-Crop blocks doesn't drop properly.
+Could be nice using block ticking for grass spread (shelter UHC players). Not implemented.
 
-Could be nice using block ticking for grass spread (shelter UHC players). And for crop growth. But not strictly required. Also tree-growing might . be a thing.
+Implemented farming of wheat, carrot, potato and beetroot. Includes farmland dynamics. Only cheat is for growing crops in a row that is used for fastest possible growth, but rarely used (never seen it). Missing implementation for pumpkins and melons since they are a bit different to the other crops.
+
+Growing trees might . be a thing.
 
 # Crafting
-Missing: Nothing
+Missing: Nothing known.
 
 # Smelting
 Even tho this works well in MiNET already, it is very common for UHC servers to implement auto-smelt on both ores as well as food. There is no auto-smelt mode currently in MiNET.
 
 # Enchanting
-Missing: Nothing
+Missing: Nothing known.
 
 # Mobs, general
 Death animation is not working. Makes it look strange when you kill them.
-Fall damage would be good to have.
+
+Fall damage for mobs would be good to have, but is not really a thing.
 
 # Friendly & passive mobs
 UHC on MCPC vanilla servers usually disable movements for mobs in order to improve performance. Hence, players are used to non-vanilla behavior and dump mobs. These mobs are essentially a source for food.
