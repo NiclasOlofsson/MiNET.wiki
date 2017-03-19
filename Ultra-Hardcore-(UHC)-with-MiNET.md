@@ -20,17 +20,17 @@ Even tho this works well in MiNET already, it is very common for UHC servers to 
 # Enchanting
 Missing: Nothing
 
+# Mobs, general
+Death animation is not working. Makes it look strange when you kill them.
+Fall damage would be good to have.
+
 # Friendly & passive mobs
 UHC on MCPC vanilla servers usually disable movements for mobs in order to improve performance. Hence, players are used to non-vanilla behavior and dump mobs. These mobs are essentially a source for food.
 
 MiNET can spawn mobs based on vanilla ruleset (biomes, etc). No AI implemented, but to provide a better game experience a simple "stroll, do something, stroll.." AI will be implemented.
 
-Missing: Spider is an essential provider of string. At this time, MiNET does not spawn spiders.
-
 # Hostile mobs
 Hostile mobs can be seen as essential to UHC and in many regards not. As you yet undecided if the AI required for fight will be implemented.
-
-Fall damage would be good to have.
 
 Maps have mob-spawners. Implement them (block entities) so players can harvest them. Make sure loot chests generate loot too.
 
