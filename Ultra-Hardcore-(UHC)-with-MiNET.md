@@ -3,8 +3,10 @@ Notes on the Minecraft vanilla features required for UHC. Using MiNET for UHC wi
 # Health
 Natural regeneration is disabled and only way of regen is from eating golden apples.
 
+BUG - Client regen: https://bugs.mojang.com/browse/MCPE-20507?filter=-2
+
 # Hunger
-Nothing special about hunger, other than it doesn't provide regeneration of health.
+Nothing special about hunger, other than it doesn't provide regeneration of health. 
 
 # Block handling (break, place)
 Could be nice using block ticking for grass spread (shelter UHC players). Not implemented.
