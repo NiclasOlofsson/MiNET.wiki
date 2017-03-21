@@ -1,12 +1,12 @@
 Notes on the Minecraft vanilla features required for UHC. Using MiNET for UHC will require a new game mode specifically implemented by the server since hardcore mode is not provided by the client. This page is about the work necessary to implement this new "hardcore" game mode.
 
 # Health
-Natural regeneration is disabled and only way of regen is from eating golden apples.
+Natural regeneration is disabled and only way of regen is from eating golden apples. Damage should be a bit more when on hardcore too.
 
 BUG - Client regen: https://bugs.mojang.com/browse/MCPE-20507?filter=-2
 
 # Hunger
-Nothing special about hunger, other than it doesn't provide regeneration of health. 
+Nothing special about hunger, other than it doesn't provide regeneration of health. This is handled by the new game mode switch to "hardcore".
 
 # Block handling (break, place)
 Could be nice using block ticking for grass spread (shelter UHC players). Not implemented.
@@ -22,6 +22,9 @@ Missing: Nothing known.
 Even tho this works well in MiNET already, it is very common for UHC servers to implement auto-smelt on both ores as well as food. There is no auto-smelt mode currently in MiNET.
 
 # Enchanting
+Missing: Nothing known.
+
+# (status) Effects
 Missing: Nothing known.
 
 # Mobs, general
@@ -41,3 +44,7 @@ Maps have mob-spawners. Implement them (block entities) so players can harvest t
 
 # TODO:
 - BUG: Regenerate issues because the client in part does it client-side.
+
+# Nether
+
+Nether is a thing in UHC, but so few venture there it's not going to be implemented in a first version at all. Needs to rethink levels and dimensions in order to deal with this. Might do a "nether level" switch at some point. Should be too hard to implement, but not a priority.
