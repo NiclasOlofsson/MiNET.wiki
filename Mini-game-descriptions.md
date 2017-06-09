@@ -34,7 +34,7 @@ To win the game, your team must win 8 rounds. If Al Jaha manages to explode a bo
 
 You can also win a round by eliminating all members of the enemy team.
 
-##Arcade
+## Arcade
 
 ### Micro Battle
 This arcade games revolves around four teams fighting each other and trying to be the last team alive. Each team spawns on a small section of the map (separated with lava) and has a small house (filled with blocks) that can be used for cover. As time goes by, the map begins to slowly compress from the outsides. If only members of one team is left alive, they win.
@@ -89,7 +89,7 @@ This twenty-player game is inspired by the "Hunger Games", where all players mus
 
 This game has 120 players that are split up into 60 teams that each have 2 members. At the beginning of the game there is a grace period where PVP is disabled, and you can gather resources for surviving. You cannot regen hearts unless you manage to create a golden apple. You must use your resources to make weapons and armoury, so that you can kill other players. If your team is last alive, then you win the game. This game usually goes for 1 to 2 hours.
 
-##Champions
+## Champions
 
 ### Dominate
 
