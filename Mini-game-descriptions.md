@@ -1,10 +1,10 @@
 These are examples of what can be implemented with the server, and probably many of them will be implemented as plugins.
 
-These descriptions is coming from http://mineplex.com/faq
+These descriptions came from http://mineplex.com/faq
 
 More mini-games at http://www.minecraftguides.org/mini-games/ including downloadable maps.
 
-##Classics
+## Classics
 
 ### Castle Siege
 
