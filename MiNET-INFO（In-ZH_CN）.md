@@ -68,8 +68,6 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
     PluginDirectory=Plugins
     //PC地图文件夹，填写方式同插件文件夹
     PCWorldFolder=World
-    //水偏移
-    PCWaterOffset=0
     //图种
     seed=noise
     //游戏模式
@@ -89,7 +87,7 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 
 # 信息区
 
-* 1.[MiNETForum](http://www.minetforum.com/forum/index.php)
+* 1.[MiNETForum](http://www.minetforum.com/forum/index.php)*由于人员过少,论坛已关闭.
  
 * 2.如果你想了解关于MiNET插件的相关信息可以进入[gitter](https://gitter.im/NiclasOlofsson/MiNET)参与各种讨论.
 
