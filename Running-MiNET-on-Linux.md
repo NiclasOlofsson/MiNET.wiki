@@ -1,5 +1,5 @@
 
-#WARNING: NOT SUPPORTED ON 0.15 - ENCRYPTION NOT IMPLEMENTED ON MONO
+# WARNING: NOT SUPPORTED ON 0.15 - ENCRYPTION NOT IMPLEMENTED ON MONO
 
 On Linux/Mac, compiling and using the server is relatively straightforward but there are a few things that can catch you out in the process. Tested with Mono `4.4.0.148`.
 
