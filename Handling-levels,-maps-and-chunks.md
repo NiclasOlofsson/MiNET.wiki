@@ -10,6 +10,8 @@ In MiNET, Worlds go under the name levels. Levels are created very simply, and u
     level.Initialize();
     player.SpawnLevel(level);
 
+A more advanced example of this can be seen here: https://gist.github.com/Polo1K/25dd5a3abc2f10bf7fe2962e97bb5dec
+
 # Optimizing levels/maps
 As a major factor of MiNET is it's performance, it is given that you want to keep that performance just as high as we've kept that. Levels & maps are a huge consideration when it comes to performance, and it is one of the things you should first think of when diagnosing performance issues. Below are some methods for optimizing your levels, and your maps, to keep up performance.
 
