@@ -96,8 +96,7 @@ You can intercept incomming packets by implementing methods that receive the pac
 Optionally, you can annotate the method with the PacketHandlerAttribute. This might increase the readability of the code, and can also change it's behaviour. Also notice the ReceiveAttribute below, marking this method as receive handler. Methods are defaulted to recieve handlers.
 
 ``` C#
-	[PacketHandler]
-	[Receive]
+	[PacketHandler, Receive]
 	public Package HandleIncomingMove(McpeMovePlayer packet)
 	{
 		return packet;
