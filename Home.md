@@ -1,8 +1,5 @@
 # Welcome to the MiNET wiki!
 
-[test](#Reference-material)
-
-
 We are trying hard to document what we learn about the protocol within the wiki, it may be sparse at the moment, but we believe that it is better than nothing, and we hope that the community can help us grow it.
 
 The pages below provide extra information upon [automatically generated Minecraft: Pocket Edition Protocol Specification](../tree/master/src/MiNET/MiNET/Net/MCPE%20Protocol%20Documentation.md)
