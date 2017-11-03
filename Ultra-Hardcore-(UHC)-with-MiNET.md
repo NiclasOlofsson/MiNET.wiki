@@ -13,7 +13,7 @@ Could be nice using block ticking for grass spread (shelter UHC players). Not im
 
 Implemented farming of wheat, carrot, potato and beetroot. Includes farmland dynamics. Only cheat is for growing crops in a row that is used for fastest possible growth, but rarely used (never seen it). Missing implementation for pumpkins and melons since they are a bit different to the other crops.
 
-Growing trees might . be a thing.
+Growing trees might be a thing(?). Leaves decay, so apples are attainable.
 
 # Crafting
 Missing: Nothing known.
@@ -35,18 +35,23 @@ UHC on MCPC vanilla servers usually disable movements for mobs in order to impro
 
 However...
 
-MiNET can spawn mobs based on vanilla ruleset (biomes, etc). AI is partially implemented. Mobs will stroll, panic, look at players and just generally look around, but they will not breed. Wolf lack the attack behavior but this will be added. Horses have behavior, but riding of animals is not yet implemented in MiNET. TBD if riding is all that important to UHC or not.
+MiNET can spawn mobs based on vanilla ruleset (biomes, etc). AI is partially implemented. Mobs will stroll, panic, look at players and just generally look around, but they will not breed. Wolf does have the attack behavior since this is an essental weapon in UHC. Horses have behavior, but riding of animals in general is not yet implemented in MiNET. TBD if riding is all that important to UHC or not.
 
 # Hostile mobs
-Hostile mobs can be seen as essential to some playing UHC, to some not so essential. Hostile mobs with AI adds a dynamic to UHC keeping players on their tows, and also provide a good source of both XP and loot (bow and string).
+Hostile mobs can be seen as essential to some playing UHC, to some not so essential. Hostile mobs with AI adds a dynamic to UHC, keeping players on their toes, and also provide a good source of both XP and loot (bow and string).
 
-AI required for fight will be implemented. Path-finding is already implemented and will be used to implement tracking. Attack behaviors need to be added.
+AI required for fight will be implemented. Path-finding is already implemented and will be used to implement tracking. Attack behaviors is added for zombies and creepers. Endermen and skeletons will be added aswell since they are essential mobs in UHC.
 
-Maps have mob-spawners. Implement them (block entities) so players can harvest them. Make sure loot chests generate loot too.
+Maps have mob-spawners. Implement them (block entities) so players can harvest them. This includes making sure loot chests generate loot too. No loot-table handling is implemented yet in MiNET.
 
-# TODO:
-- BUG: Regenerate issues because the client in part does it client-side.
+# Nether mobs
 
-# Nether
+Nether is a thing in UHC, but so few venture there it's not going to be fully implemented in a first version. Nether is implemented as far as dimension changing (portals), but none of the mobs have been implemented. Since severel essential nether mobs fly, this is beyond scope for first release.
 
-Nether is a thing in UHC, but so few venture there it's not going to be implemented in a first version at all. Needs to rethink levels and dimensions in order to deal with this. Might do a "nether level" switch at some point. Should be too hard to implement, but not a priority.
+# World generation
+
+World generation in vanilla is probably one of the hardest things to implement in Minecraft. And whatever MiNET would generate would still be a budget (lame) version of vanilla world generation. So this is not going to be implemented (ever). Use MC Java Edition pre-generated maps (anvil format).
+
+# World border
+
+MCPE doesn't have world borders. However, large scale tests with glass have proven to work effeciently enough to be used as a replacement for the vanilla world border.
