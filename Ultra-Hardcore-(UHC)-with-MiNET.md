@@ -30,23 +30,41 @@ Missing: Nothing known.
 # Mobs, general
 Fall damage for mobs would be good to have, but is not really a thing.
 
-# Friendly & passive mobs
-UHC on MCPC vanilla servers usually disable movements for mobs in order to improve performance. Hence, players are used to non-vanilla behavior and dump mobs. These mobs are essentially a source for food.
+## Friendly & passive mobs
+UHC on MCPC vanilla servers usually disable movements for passive mobs in order to improve performance. Hence, players are used to non-vanilla behavior and dump mobs. These mobs are essentially a source for food.
 
 However...
 
-MiNET can spawn mobs based on vanilla ruleset (biomes, etc). AI is partially implemented. Mobs will stroll, panic, look at players and just generally look around, but they will not breed. Wolf does have the attack behavior since this is an essental weapon in UHC. Horses have behavior, but riding of animals in general is not yet implemented in MiNET. TBD if riding is all that important to UHC or not.
+MiNET can spawn mobs based on vanilla ruleset (biomes, etc). AI is implemented to great extent. Mobs will stroll, panic, look at players and just generally look around, but they will not breed. Wolf does have the attack behavior since this is an essental weapon in UHC. Horses have behavior, but riding of animals in general is not yet implemented in MiNET. TBD if riding is all that important to UHC or not.
 
-# Hostile mobs
+Passive mobs currently implemented or planned
+- [x] Sheep
+- [x] Chicken
+- [x] Pig
+- [x] Cow
+- [x] Wolf
+- [x] Rabbit
+- [x] Horse
+
+## Hostile mobs
 Hostile mobs can be seen as essential to some playing UHC, to some not so essential. Hostile mobs with AI adds a dynamic to UHC, keeping players on their toes, and also provide a good source of both XP and loot (bow and string).
 
 AI required for fight will be implemented. Path-finding is already implemented and will be used to implement tracking. Attack behaviors is added for zombies and creepers. Endermen and skeletons will be added aswell since they are essential mobs in UHC.
 
 Maps have mob-spawners. Implement them (block entities) so players can harvest them. This includes making sure loot chests generate loot too. No loot-table handling is implemented yet in MiNET.
 
-# Nether mobs
+Hostile mobs currently implemented or planned
+- [x] Spider
+- [x] Zombie
+- [ ] Skeleton
+- [x] Creeper
+- [ ] Enderman
+- [ ] Slime
+- [ ] Cave spider
 
-Nether is a thing in UHC, but so few venture there it's not going to be fully implemented in a first version. Nether is implemented as far as dimension changing (portals), but none of the mobs have been implemented. Since severel essential nether mobs fly, this is beyond scope for first release.
+## Nether mobs
+
+Nether is a thing in UHC, but so few venture there it's not going to be fully implemented in a first version. Nether is implemented as far as dimension changing (portals), but none of the mobs have been implemented. Since several essential nether mobs fly, this is beyond scope for first release.
 
 # World generation
 
