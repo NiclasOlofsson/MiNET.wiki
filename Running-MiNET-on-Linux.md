@@ -1,31 +1,27 @@
 
-# WARNING: NOT SUPPORTED ON 0.15 - ENCRYPTION NOT IMPLEMENTED ON MONO
+# WARNING: ENCRYPTION NOT IMPLEMENTED ON MONO
 
-On Linux/Mac, compiling and using the server is relatively straightforward but there are a few things that can catch you out in the process. Tested with Mono `4.4.0.148`.
+On Linux/Mac, compiling and using the server is relatively straightforward but there are a few things that can catch you out in the process. Tested with Mono `5.4.1` (Ubuntu).
 
 ### Compiling the server
 
 The first step is to clone the repository.
 
-    git clone https://github.com/NiclasOlofsson/MiNET.git
+`git clone https://github.com/NiclasOlofsson/MiNET.git`
 
-Once you've cloned the repository, you can use the `xbuild` tool to compile the code. You'll need a relatively recent version of Mono to be able to run the server (3.10.x) and you might find that your distribution's repositories (if you're relying on them) have a version that's too old. As a result, you may want to looking into downloading the latest stable Mono build from the [website](http://www.mono-project.com/download/#download-lin). xbuild will want to be given the path to the solution file to work:
+Once you've cloned the repository, you can use the `msbuild` tool to compile the code. You'll need a relatively recent version of Mono to be able to run the server (5.4.1) and you might find that your distribution's repositories (if you're relying on them) have a version that's too old. As a result, you may want to looking into downloading the latest stable Mono build from the [website](http://www.mono-project.com/download/#download-lin). `msbuild` will want to be given the path to the solution file to work:
 
-    xbuild src/MiNET/MiNET.sln
+`msbuild src/MiNET/MiNET.sln /p:Configuration=Linux`
 
-If the build fails, because of many errors like `The predefined type 'System.Exception' is not defined or imported` try manually setting the TargetFrameworkVersion:
+If the build fails because of `The type or namespace name 'Topshelf' could not be found. Are you missing an assembly reference?` you have to manually restore the package(s) with NuGet:
 
-    xbuild /p:TargetFrameworkVersion="v4.6" src/MiNET/MiNET.sln
-
-If the build fails because of `The type or namespace name 'Topshelf' could not be found. Are you missing an assembly reference?` you have to manually restore the package(s) with nuget:
-
-    nuget restore src/MiNET/MiNET.sln
+`nuget restore src/MiNET/MiNET.sln`
 
 ### Running the server
 
 Now that the code is compiled, you can run the MiNET.Service.exe file using Mono:
 
-    cd src/MiNET/MiNET.Service/bin/Debug; mono MiNET.Service.exe
+`cd src/MiNET/MiNET.Service/bin/Linux; mono MiNET.Service.exe`
 
 If everything went as expected, you should see the following output:
 
@@ -43,7 +39,7 @@ MiNET runing. Press <enter> to stop service..
 
 You might have some issues with the tool downloading NuGet packages. You'll see an error like the one below if this is the case:
 
-    WARNING: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure
+`WARNING: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure`
 
 To fix this, follow the instructions in [this StackOverflow answer](http://stackoverflow.com/a/16589218).
 
