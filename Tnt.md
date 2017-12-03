@@ -16,5 +16,5 @@ It then iterates through all the affected blocks (not Air) and
 
 Then it sends an MCPE Explode with the absolute coordinates of the explosion center, a radius of the explosion, and a list of coordinates for all affected blocks.
 
-Depending on your implementation, it will send block updates when you set the blocks above, otherwise you just send them after the explosion. Do note, that sending block updates needs to be handled with care, because it has a tendency of creating a lot of lag on the client as well as the server. MiNET experience minial lag on a normal TNT, but larger booms (radius of 100 and more) creates a much bigger lag (but still ok).
+Depending on your implementation, it will send block updates when you set the blocks above, otherwise you just send them after the explosion. Do note, that sending block updates needs to be handled with care, because it has a tendency of creating a lot of lag on the client as well as the server. MiNET experience minimal lag on a normal TNT, but larger booms (radius of 100 and more) creates a much bigger lag (but still ok).
 
