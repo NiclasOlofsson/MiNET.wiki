@@ -12,17 +12,15 @@ This list does not contain everything within MiNET, as many things that are not 
 - [x] Armour.
 - [x] Crafting.
 - [x] Smelting.
-- [x] Health management is implemented, but not using armour and damage calculations correctly.
+- [x] Health and damage.
 - [x] Plugin development (full support)
 - [x] Spawn mobs using Plugin API.
-- [ ] Mobs with AI.
-- [ ] Pushback on entities.
+- [ ] Mobs with AI (implemented AI, but not on all entities. Please see UHC for more information).
+- [x] Pushback on entities.
 - [x] Gravity and movement controlled by server (arrows, snowballs, etc).
 - [x] Flatland generator.
-- [ ] Noise based generator (Works, but still in development).
-- [ ] Biomes for Noise based Generator.
 - [ ] Rails & Minecarts
-- [ ] Boats
+- [x] Boats
 
 ## Performance
 Currently at 700 simultaneous players within visiable distance of eachother. TPS 10-20ms. Latency around 15ms. Aprox it means 10.000.000 player moves per second handled by the server at 4-600Mbit/s outgoing.
