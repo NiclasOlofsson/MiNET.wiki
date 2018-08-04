@@ -144,13 +144,12 @@ Blank lines are also ignored.
       <td>
         List
         <ul>
-          <li>anvil</li>
-          <li>flat or flatland</li>
+          <li>anvil, flat or flatland</li>
           <li>cool</li>
           <li>experimental</li>
         </ul>
       </td>
-      <td>flat</td>
+      <td>anvil</td>
       <td>The world provider to be used</td>
     </tr>
     <tr>
