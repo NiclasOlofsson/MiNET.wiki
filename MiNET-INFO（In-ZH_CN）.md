@@ -86,24 +86,14 @@ MINET是一个C#开发的用于给MCPE开服的客户端应用程序
 ***
 
 # 信息区
-
-* 1.[MiNETForum](http://www.minetforum.com/forum/index.php)*由于人员过少,论坛已关闭.
  
-* 2.如果你想了解关于MiNET插件的相关信息可以进入[gitter](https://gitter.im/NiclasOlofsson/MiNET)参与各种讨论.
-
-***
-
-# 主页地址
-
-* http://www.minetforum.com/
+* 1.如果你想了解关于MiNET插件的相关信息可以进入[![Chat](https://img.shields.io/badge/chat-on%20discord-7289da.svg)](https://discord.gg/xCNrhDd) 参与各种讨论.
 
 ***
 
 # 联系我们的方式：
 
 * 1.MiNET中文官方群：365475738
-
-* 2.[我们的GitHub小组](https://github.com/MiNETPlugins)
 
 ***
 
