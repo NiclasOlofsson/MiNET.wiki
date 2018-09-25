@@ -4,7 +4,7 @@
 * Install VS2015 in Windows 10
 * Install VS CODE in MAC
 * Share the Download Folder by VMware Setting
-* Set the Download Filder to Y: by Windows 10
+* Set the Download Folder to Y: by Windows 10
 * Set the network to bridge mode by VMware Setting
 * Download MiNET source code into the Download Folder
 * Download a PC mine game map to ./world
