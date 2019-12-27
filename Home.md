@@ -14,6 +14,7 @@ The pages below provide extra information upon [automatically generated Minecraf
 [[Block Entities]]  
 [[Bow & Arrows]]  
 [[Ultra Hardcore (UHC) with MiNET]]  
+[[Inventory Transactions]]
 
 ## Reference material:
 
