@@ -13,13 +13,16 @@ There are 5 basic types of transactions
 Handles moving items within an inventory (like rearranging items in the player inventory), or moving them between inventories (from the player inventory to a chest, crafting grid, etc). For any normal inventory action, this will have 2 transactions; one transaction for the inventory/slot where the item is moved from, and one transaction for the inventory/slot that the item is moving to. Each of these transactions specify the existing inventory (id), the (old) content of the slot, and the new content for the same slot.
 
 ### Origins
-Each transaction above specifies a _source_ for the items. Basically, this is used as an indicator to signal where the items being dealt with in the transaction is coming from. This is necessary in order to create items out of thin air, or from non-typical container based transactions. Creative inventory and world interaction are 2 typcial sources for items. In this sense the whole "world" is treated as a big inventory that can create/contain items.
+Each transaction above specifies a _source_ for the items. Basically, this is used as an indicator to signal where the items being dealt with in the transaction is coming from. This is necessary in order to create items out of thin air, or from non-typical container based transactions. Creative inventory, crafting and world interaction are typcial sources for items. In this sense the whole "world" is treated as a big inventory that can create/contain items.
 
 The most commonly used sources are
 * Containers
 * Creative inventory
 * Crafting
 * World (interactions)
+
+### Inventory actions
+Many transactions follow as a cause of some operation performed in context of the type of transaction. These are called actions and further indicate intent of the current transaction(s) and what to expect/verify when balancing the transactions.
 
 ## Inventory mismatch transactions
 A special transaction to deal with out-of-sync issues between client and server.
