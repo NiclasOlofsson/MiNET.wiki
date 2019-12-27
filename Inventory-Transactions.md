@@ -22,7 +22,7 @@ The most commonly used sources are
 * World (interactions)
 
 ### Inventory actions
-Many transactions follow as a cause of some operation performed in context of the type of transaction. These are called actions and further indicate intent of the current transaction(s) and what to expect/verify when balancing the transactions.
+Many transactions follow as a cause of some operation performed in context of the type of transaction. These are called actions and further indicate intent of the current transaction(s) and what to expect/verify when balancing the transactions. A typical example is when an item is used, the action will indicate if it is an place, use or destroy action.
 
 ## Inventory mismatch transactions
 A special transaction to deal with out-of-sync issues between client and server.
