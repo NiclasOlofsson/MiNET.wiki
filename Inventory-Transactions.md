@@ -36,3 +36,14 @@ A specialized version of "use item transaction", dealing with item use applied t
 ## Item release transactions
 Use to communicate various item usage related actions.
 
+# Implementation notes
+
+## Test cases
+Creative, regular move (via cursor)
+Creative shift-click (no cursor)
+
+Survival, regular move (via cursor)
+Creative shift-click (no cursor)
+
+Armor, regular move (via cursor)
+Armor, 
