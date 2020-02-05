@@ -1,6 +1,6 @@
 ## Prerequisites
 
-[.NET Core 2.1 SDK](https://www.microsoft.com/net/download/dotnet-core/2.1)
+[.NET Core 3.0 SDK](https://dotnet.microsoft.com/download/dotnet-core/3.0)
 
 ## Getting the source
 
