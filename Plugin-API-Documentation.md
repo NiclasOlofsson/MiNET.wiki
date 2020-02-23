@@ -39,8 +39,7 @@ The following example code will listen for the command '/min'.
 Below, a more complete example of how to trigger an explosion with the radius specified.
 
 ``` C#
-	[Command]
-	[Description("Creates an explosion with the specified radius.")]
+	[Command(Description = "Creates an explosion with the specified radius.")]
 	public void Boom(Player player, int radius = 10)
 	{
 		new Explosion(
@@ -67,8 +66,7 @@ This greatly reduce the code necessary for the plugin author to write in order t
 The API also support the following notation in order to bypass the type conversion and send the arguments directly (warning: bug in this right now)
 
 ``` C#
-	[Command]
-	[Description("Generic command with args.")]
+	[Command(Description = "Generic command with args.")]
 	public void Generic(Player player, string[] args)
 	{
 		Log.Info("Generic command executed.");
