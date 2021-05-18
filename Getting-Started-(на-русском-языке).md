@@ -1,6 +1,7 @@
 ## Необходимое ПО
 
 [.NET Core 3.1 SDK (для Ubuntu)](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu)
+
 [.NET Core 3.1 SDK (для Debian)](https://docs.microsoft.com/en-us/dotnet/core/install/linux-debian)
 
 ## Работа с исходным кодом
