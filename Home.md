@@ -15,6 +15,8 @@ The pages below provide extra information upon [automatically generated Minecraf
 [[Bow & Arrows]]  
 [[Ultra Hardcore (UHC) with MiNET]]  
 [[Inventory Transactions]]
+[[Encryption 1.17 forward]]
+
 
 ## Reference material:
 
