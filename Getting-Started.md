@@ -1,6 +1,6 @@
 ## Prerequisites
 
-Minimal [.NET 5.0 SDK](https://dotnet.microsoft.com/download/dotnet/5.0)
+Minimal [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0)
 
 ## Getting the source
 
